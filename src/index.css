@@ -1,0 +1,278 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Light Theme - White + #18c3b2 */
+    --background: 0 0% 100%; /* white */
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 174 70% 44%; /* #18c3b2 */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 98%;
+    --secondary-foreground: 222.2 84% 4.9%;
+
+    --muted: 210 40% 98%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 174 70% 44%; /* #18c3b2 */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 174 70% 44%;
+
+    /* Logistics specific colors */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    
+    --info: 221 83% 53%;
+    --info-foreground: 0 0% 100%;
+    
+    /* Enhanced theme variables */
+    --theme-primary: 174 70% 44%;
+    --theme-primary-foreground: 0 0% 100%;
+    --theme-background: 0 0% 100%;
+    --theme-foreground: 222.2 84% 4.9%;
+    --theme-accent: 174 70% 44%;
+    --theme-accent-foreground: 0 0% 100%;
+    
+    /* Gradients with new color scheme */
+    --gradient-primary: linear-gradient(135deg, hsl(174 70% 44%), hsl(174 70% 54%));
+    --gradient-secondary: linear-gradient(135deg, hsl(210 40% 98%), hsl(0 0% 100%));
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 76% 46%));
+    --gradient-warning: linear-gradient(135deg, hsl(38 92% 50%), hsl(38 92% 60%));
+    --gradient-info: linear-gradient(135deg, hsl(221 83% 53%), hsl(221 83% 63%));
+    
+    /* Shadows */
+    --shadow-subtle: 0 1px 3px 0 hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+    --shadow-medium: 0 4px 6px -1px hsl(0 0% 0% / 0.1), 0 2px 4px -2px hsl(0 0% 0% / 0.1);
+    --shadow-large: 0 10px 15px -3px hsl(0 0% 0% / 0.1), 0 4px 6px -4px hsl(0 0% 0% / 0.1);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 174 70% 44%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 174 70% 44%;
+  }
+
+  .dark {
+    /* Dark Theme - Light and Dark Purple (Kiro-inspired) */
+    --background: 249 22% 12%; /* dark purple base */
+    --foreground: 0 0% 95%;
+
+    --card: 249 22% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 249 22% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 263 70% 70%; /* light purple */
+    --primary-foreground: 249 22% 12%;
+
+    --secondary: 249 15% 18%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 249 15% 18%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 263 70% 70%; /* light purple */
+    --accent-foreground: 249 22% 12%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 95%;
+
+    --border: 249 15% 18%;
+    --input: 249 15% 18%;
+    --ring: 263 70% 70%;
+
+    /* Logistics specific colors for dark theme */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    
+    --info: 263 50% 60%;
+    --info-foreground: 249 22% 12%;
+
+    /* Enhanced theme variables for dark */
+    --theme-primary: 263 70% 70%;
+    --theme-primary-foreground: 249 22% 12%;
+    --theme-background: 249 22% 12%;
+    --theme-foreground: 0 0% 95%;
+    --theme-accent: 263 70% 70%;
+    --theme-accent-foreground: 249 22% 12%;
+
+    /* Dark theme gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(263 70% 70%), hsl(263 70% 60%));
+    --gradient-secondary: linear-gradient(135deg, hsl(249 15% 18%), hsl(249 22% 12%));
+    --gradient-success: linear-gradient(135deg, hsl(142 76% 36%), hsl(142 76% 46%));
+    --gradient-warning: linear-gradient(135deg, hsl(38 92% 50%), hsl(38 92% 60%));
+    --gradient-info: linear-gradient(135deg, hsl(263 50% 60%), hsl(263 50% 70%));
+
+    /* Sidebar colors for dark theme */
+    --sidebar-background: 249 22% 12%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 263 70% 70%;
+    --sidebar-primary-foreground: 249 22% 12%;
+    --sidebar-accent: 249 15% 18%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 249 15% 18%;
+    --sidebar-ring: 263 70% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    /* Theme transition animations */
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Enhanced theme transition class */
+  .theme-transition {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Smooth transitions for theme-aware components */
+  .theme-aware {
+    transition: 
+      background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+      color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+      border-color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+      box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+      transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Shimmer animation for loading states */
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s infinite;
+  }
+
+  /* Enhanced color variations for KPI cards with higher intensity */
+  .bg-emerald-25\/20 {
+    background-color: hsl(142 76% 96% / 0.2);
+  }
+  
+  .bg-amber-25\/20 {
+    background-color: hsl(38 92% 96% / 0.2);
+  }
+  
+  .bg-sky-25\/20 {
+    background-color: hsl(221 83% 96% / 0.2);
+  }
+
+  /* Higher intensity background colors */
+  .bg-emerald-100\/80 {
+    background-color: hsl(142 76% 91% / 0.8);
+  }
+  
+  .bg-emerald-50\/60 {
+    background-color: hsl(142 76% 96% / 0.6);
+  }
+
+  .bg-amber-100\/80 {
+    background-color: hsl(38 92% 91% / 0.8);
+  }
+  
+  .bg-amber-50\/60 {
+    background-color: hsl(38 92% 96% / 0.6);
+  }
+
+  .bg-sky-100\/80 {
+    background-color: hsl(221 83% 91% / 0.8);
+  }
+  
+  .bg-sky-50\/60 {
+    background-color: hsl(221 83% 96% / 0.6);
+  }
+
+  /* Dark mode enhanced colors */
+  .dark .bg-emerald-950\/40 {
+    background-color: hsl(142 76% 4% / 0.4);
+  }
+  
+  .dark .bg-emerald-900\/25 {
+    background-color: hsl(142 76% 9% / 0.25);
+  }
+  
+  .dark .bg-emerald-800\/10 {
+    background-color: hsl(142 76% 14% / 0.1);
+  }
+
+  .dark .bg-amber-950\/40 {
+    background-color: hsl(38 92% 4% / 0.4);
+  }
+  
+  .dark .bg-amber-900\/25 {
+    background-color: hsl(38 92% 9% / 0.25);
+  }
+  
+  .dark .bg-amber-800\/10 {
+    background-color: hsl(38 92% 14% / 0.1);
+  }
+
+  .dark .bg-sky-950\/40 {
+    background-color: hsl(221 83% 4% / 0.4);
+  }
+  
+  .dark .bg-sky-900\/25 {
+    background-color: hsl(221 83% 9% / 0.25);
+  }
+  
+  .dark .bg-sky-800\/10 {
+    background-color: hsl(221 83% 14% / 0.1);
+  }
+}/* S
+crollbar utilities for horizontal navigation */
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .scroll-smooth {
+    scroll-behavior: smooth;
+  }
+}
